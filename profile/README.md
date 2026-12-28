@@ -32,3 +32,5 @@ Every tool released here follows the same baseline invariants:
 
 - [Why a Read-Only IAM Role Won't Stop a 13,000× S3/GCS Metadata Bill (and How to Catch It in `pytest`)](https://systemsinproduction.dev/writing/iam-wont-stop-storage-api-storms/)
 - [Why Developers Ignore CI Security Scans (and How Git-Native Decision Memory Fixes It)](https://systemsinproduction.dev/writing/why-developers-ignore-ci-security-scans/)
+- [Why Headline LLM Eval Averages Lie: Same ~49% Score, a Third of Safety Flags Gone](https://systemsinproduction.dev/writing/why-headline-llm-eval-averages-lie/)
+- [What Breaks First in Real-Time Voice AI: CPU Autoscaling, Memory Reservations, and Empty Rooms](https://systemsinproduction.dev/writing/scaling-and-cost-traps-in-realtime-voice-agents/)
